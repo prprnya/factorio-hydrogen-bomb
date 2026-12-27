@@ -17,6 +17,10 @@ Use a disposable Space Age save. Record the Factorio version and enabled mods. C
 
 Keep the [README](README.md) focused on players. When changing visible text, compare the section names and keys in [each locale](locale/) against [English](locale/en/). Check translated names, descriptions, and any rich text in the game.
 
+## Commit messages
+
+Write commit messages in English and follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+
 ## Packaging and release
 
 1. Set the release version in [info.json](info.json) and add a matching dated entry at the top of [changelog.txt](changelog.txt). Review the short description and README together. The Mod Portal displays them as the summary and full description.
