@@ -1,6 +1,6 @@
 # Contributing to Hydrogen Bomb
 
-See the [shared contribution guide](https://github.com/prprnya/.github/blob/main/CONTRIBUTING.md) for issue and pull request conventions.
+Follow the [shared contribution guidelines](https://github.com/prprnya/.github/blob/main/CONTRIBUTING.md) and the project-specific requirements below.
 
 [data-final-fixes.lua](data-final-fixes.lua) defines the prototypes and selects the item warning based on legendary quality availability. Keep prototype names aligned with the locale keys, including the achievement ID `a-thousand-suns`.
 
